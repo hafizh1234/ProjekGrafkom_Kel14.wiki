@@ -16,7 +16,7 @@ Flash Ball 0.7 merupakan game Endless Running 3D yang memiliki alur cerita diman
 
 • SS Gambar 3-4
 
-https://drive.google.com/drive/folders/1n8bdBFUQMFQYXooazwO7vZNOFGAUFXcB
+https://drive.google.com/open?id=1n8bdBFUQMFQYXooazwO7vZNOFGAUFXcB
 
 1. Awal Mulai Game.
 2. Bola Berjalan.
